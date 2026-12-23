@@ -1,3 +1,7 @@
+# DEPRECATED BY **[FuzziPeripherals](https://github.com/MrFuzzihead/FuzziPeripherals)**
+
+# CollectiveFramework
+
 # Peripherals++
 
 [![](https://img.shields.io/badge/Minecraft-1.7.10-62a34a)](https://minecraft.wiki/w/Java_Edition_1.7.10)
